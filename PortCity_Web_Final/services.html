@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PortCity | Aktiviteler</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">PortCity</div>
+
+    <nav class="menu">
+      <a class="nav-link" href="index.html">Ana Sayfa</a>
+      <a class="nav-link" href="about.html">Hakkımızda</a>
+      <a class="nav-link" href="services.html">Aktiviteler</a>
+      <a class="nav-link" href="contact.html">İletişim</a>
+    </nav>
+
+    <button id="themeBtn" class="btn">🎨 Tema Değiştir</button>
+  </header>
+
+  <main class="container">
+    <h1>Aktiviteler</h1>
+    <p>Aktivitenin üstüne gel: kısa açıklama görünsün.</p>
+
+    <section class="card">
+      <h2>Dinamik Aktivite Listesi</h2>
+      <ul id="activityList" class="activity-list"></ul>
+      <small class="muted">* Liste JS array + loop ile yazdırılır.</small>
+    </section>
+  </main>
+
+  <footer class="footer">
+    © <span id="year"></span> PortCity
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
